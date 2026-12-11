@@ -28,6 +28,8 @@ An original 4 x 4 km map of Hessian hill country made with the War Thunder CDK. 
 
 ## Install
 
+You need the WTOffline launcher by Sh3ll_in_Sh3ll first: [download it from the WT-Offline releases](https://git.wto-project.net/Sh3ll_in_Sh3ll/WT-Offline/releases).
+
 Unzip the release. Copy both folders, `custom-tank-assault` and `custom-tank-attack`, into `%APPDATA%\WTOffline Launcher\mods\`. Enable both mods in the launcher, then choose **Attack (Custom)** in the PvE section.
 
 ## Config
@@ -44,7 +46,7 @@ Unzip the release. Copy both folders, `custom-tank-assault` and `custom-tank-att
 
 ## Built with
 
-- **[WT-Offline](https://git.wto-project.net/Sh3ll_in_Sh3ll/WT-Offline)** by **Sh3ll_in_Sh3ll** (WTOffline launcher 0.1.7; earlier home: [N0VAN0M4LY/WT-Offline](https://github.com/N0VAN0M4LY/WT-Offline)). Thanks for making offline War Thunder and its mod support possible. It runs War Thunder against a local server with AI bots, and its mod system (pack overlays, BLK text patches, GUI patches, server scripts) is what makes these modes possible at all. The modes also rely on its custom ground AI.
+- **[WT-Offline](https://git.wto-project.net/Sh3ll_in_Sh3ll/WT-Offline)** by **Sh3ll_in_Sh3ll** (WTOffline launcher 0.1.7; earlier home: [N0VAN0M4LY/WT-Offline](https://github.com/N0VAN0M4LY/WT-Offline)). Thanks for making offline War Thunder and its mod support possible. Download the launcher here: [WT-Offline releases](https://git.wto-project.net/Sh3ll_in_Sh3ll/WT-Offline/releases). It runs War Thunder against a local server with AI bots, and its mod system (pack overlays, BLK text patches, GUI patches, server scripts) is what makes these modes possible at all. The modes also rely on its custom ground AI.
 - **War Thunder CDK** (Gaijin's official modding kit from Steam: daEditorX, the mission editor and the asset viewer). Hessen Hook's terrain, land classes, roads, hedges and navigation mesh were generated and exported with it. The trees and houses come from the stock Fulda land classes.
 - **[DagorEngine source](https://github.com/GaijinEntertainment/DagorEngine)** (Gaijin, open source). This was a reference for the BLK format, the level plugin settings (`genLayers`, `navMesh`) and the heightmap format.
 - **Stock War Thunder data**, referenced by path only:
