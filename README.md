@@ -44,7 +44,7 @@ Unzip the release. Copy both folders, `custom-tank-assault` and `custom-tank-att
 
 ## Built with
 
-- **[WT-Offline](https://git.wto-project.net/Sh3ll_in_Sh3ll/WT-Offline)** (WTOffline launcher 0.1.7, originally [N0VAN0M4LY/WT-Offline](https://github.com/N0VAN0M4LY/WT-Offline)). It runs War Thunder against a local server with AI bots, and its mod system (pack overlays, BLK text patches, GUI patches, server scripts) is what makes these modes possible at all. The modes also rely on its custom ground AI.
+- **[WT-Offline](https://git.wto-project.net/Sh3ll_in_Sh3ll/WT-Offline)** by **Sh3ll_in_Sh3ll** (WTOffline launcher 0.1.7; earlier home: [N0VAN0M4LY/WT-Offline](https://github.com/N0VAN0M4LY/WT-Offline)). Thanks for making offline War Thunder and its mod support possible. It runs War Thunder against a local server with AI bots, and its mod system (pack overlays, BLK text patches, GUI patches, server scripts) is what makes these modes possible at all. The modes also rely on its custom ground AI.
 - **War Thunder CDK** (Gaijin's official modding kit from Steam: daEditorX, the mission editor and the asset viewer). Hessen Hook's terrain, land classes, roads, hedges and navigation mesh were generated and exported with it. The trees and houses come from the stock Fulda land classes.
 - **[DagorEngine source](https://github.com/GaijinEntertainment/DagorEngine)** (Gaijin, open source). This was a reference for the BLK format, the level plugin settings (`genLayers`, `navMesh`) and the heightmap format.
 - **Stock War Thunder data**, referenced by path only:
