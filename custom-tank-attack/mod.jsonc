@@ -1,0 +1,11 @@
+// yo: Attack (Custom): take A, then B, then C against PvE waves. Needs Custom Tank Assault for the wave logic.
+{
+  "format": 1,
+  "id": "krei.custom-tank-attack",
+  "name": { "en": "Custom Tank Attack", "zh-CN": "Custom Tank Attack" },
+  "version": "0.2.0",
+  "author": "kreis",
+  "description": { "en": "Attack (Custom) tank PvE mode: capture points A, B and C in order while enemy waves push back. Requires Custom Tank Assault." },
+  "api_version": "0.1-experimental",
+  "game_versions": ["2.61.0.*"]
+}

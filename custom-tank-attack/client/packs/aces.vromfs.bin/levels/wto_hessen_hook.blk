@@ -1,0 +1,7 @@
+// yo: level settings for the original Hessen Hook map: Fulda's look (sky, grass, weather), own 4 km tank map frame centred on 0,0
+include "avg_fulda.blk"
+@override:aiTanksMapCoord0:p2=-2048.0, -2048.0
+@override:aiTanksMapCoord1:p2=2048.0, 2048.0
+@override:tankMapCoord0:p2=-2048.0, -2048.0
+@override:tankMapCoord1:p2=2048.0, 2048.0
+@override:average_ground_level:r=60.0

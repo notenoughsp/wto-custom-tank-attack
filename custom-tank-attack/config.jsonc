@@ -1,0 +1,7 @@
+// Krei Pack settings. Restart the launcher after changing.
+{
+  // true: ammo and missiles refill every 10 s in Attack (Custom); false: rearm in the circle like stock
+  "ammoRegen": true,
+  // extra allied bots in Attack (Custom) on top of the stock 7 (0-24)
+  "extraAllyBots": 1
+}

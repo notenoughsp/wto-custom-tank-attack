@@ -1,0 +1,6 @@
+// yo: registers the Attack (Custom) missions in the pve category
+{
+ "ops": [
+  { "op": "addParam", "path": ["skirmish", "pve"], "name": "m", "value": { "type": "string", "value": "wto_hessen_hook_pve_attack" } }
+ ]
+}
