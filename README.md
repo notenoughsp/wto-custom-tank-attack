@@ -2,7 +2,7 @@
 
 A WTOffline mod that adds **Attack (Custom)**, a tank PvE mode in which you take three points one after the other while AI waves defend them.
 
-Requires the **Custom Tank Assault** mod, which provides the wave logic and ammo regen.
+It needs the **Custom Tank Assault** mod (wave logic, ammo regen), which is included here. Custom Tank Assault also adds the Assault (Custom) mode on the stock PvE maps.
 
 ## The mode
 
@@ -28,7 +28,7 @@ An original 4 x 4 km map of Hessian hill country made with the War Thunder CDK. 
 
 ## Install
 
-Copy the `custom-tank-attack` folder into `%APPDATA%\WTOffline Launcher\mods\`. Enable it in the launcher next to Custom Tank Assault, then choose **Attack (Custom)** in the PvE section.
+Unzip the release. Copy both folders, `custom-tank-assault` and `custom-tank-attack`, into `%APPDATA%\WTOffline Launcher\mods\`. Enable both mods in the launcher, then choose **Attack (Custom)** in the PvE section.
 
 ## Config
 

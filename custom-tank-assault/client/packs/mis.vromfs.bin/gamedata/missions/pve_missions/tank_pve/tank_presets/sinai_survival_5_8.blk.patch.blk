@@ -1,0 +1,31 @@
+// yo: allied copies of enemy tank groups, bought through the Assault (Custom) shop
+"@override:units"{
+  "@clone:tankModels[1]"{
+    "@override:name":t="wto_ally_mbt"
+    "@override:props"{
+      "@override:army":i=1
+      "@override:isDelayed":b=yes
+    }
+  }
+  "@clone:tankModels[3]"{
+    "@override:name":t="wto_ally_light"
+    "@override:props"{
+      "@override:army":i=1
+      "@override:isDelayed":b=yes
+    }
+  }
+  "@clone:tankModels[3]"{
+    "@override:name":t="wto_ally_aa"
+    "@override:props"{
+      "@override:army":i=1
+      "@override:isDelayed":b=yes
+    }
+  }
+  "@clone:armada[0]"{
+    "@override:name":t="wto_ally_air"
+    "@override:props"{
+      "@override:army":i=1
+      "@override:isDelayed":b=yes
+    }
+  }
+}

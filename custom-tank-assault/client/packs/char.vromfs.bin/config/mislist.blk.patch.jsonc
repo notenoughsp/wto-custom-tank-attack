@@ -1,0 +1,173 @@
+// yo: registers the custom Assault missions in the pve category
+{
+ "ops": [
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "ardennes_battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "ardennes_battle_for_survival_8_players_pve_custom_noregen"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "battle_for_survival_8_players_pve_custom_noregen"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "fulda_battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "fulda_battle_for_survival_8_players_pve_custom_noregen"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "japan_battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "japan_battle_for_survival_8_players_pve_custom_noregen"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "kursk_battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "kursk_battle_for_survival_8_players_pve_custom_noregen"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "sector_montmedy_battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "sector_montmedy_battle_for_survival_8_players_pve_custom_noregen"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "sinai_battle_for_survival_8_players_pve_custom"
+   }
+  },
+  {
+   "op": "addParam",
+   "path": [
+    "skirmish",
+    "pve"
+   ],
+   "name": "m",
+   "value": {
+    "type": "string",
+    "value": "sinai_battle_for_survival_8_players_pve_custom_noregen"
+   }
+  }
+ ]
+}

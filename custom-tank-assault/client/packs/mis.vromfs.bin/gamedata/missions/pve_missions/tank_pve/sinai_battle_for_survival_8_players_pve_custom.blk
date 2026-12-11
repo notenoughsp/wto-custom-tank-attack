@@ -1,0 +1,75 @@
+// yo: Assault (Custom) mission, patched on top of the receiver's stock sinai_battle_for_survival_8_players_pve
+include "/gamedata/missions/pve_missions/tank_pve/sinai_battle_for_survival_8_players_pve.blk"
+
+"@override:mission_settings"{
+  "@override:mission"{
+    allowedUnitTypes{
+      isAirplanesAllowed:b=yes
+      isTanksAllowed:b=yes
+      isShipsAllowed:b=no
+      isHelicoptersAllowed:b=yes
+    }
+  }
+}
+
+"@override:imports"{
+  "@override:import_record[7]"{
+    "@override:file":t="gamedata/missions/pve_missions/tank_pve/templates/pve_logic_custom_template.blk"
+  }
+  import_record{
+    file:t="gamedata/missions/cta/tanks/sinai/template_sinai_air_spawns.blk"
+    importAreas:b=yes
+    importUnits:b=yes
+    importTriggers:b=yes
+    importMissionObjectives:b=yes
+    importWayPoints:b=yes
+    importDialogs:b=yes
+    showAreas:b=yes
+    showUnits:b=yes
+    showTriggers:b=yes
+    showMissionObjectives:b=yes
+    showWayPoints:b=yes
+    showDialogs:b=yes
+    excludes{
+    }
+  }
+}
+
+"@override:triggers"{
+  wto_hide_airfield_marks{
+    is_enabled:b=yes
+    comments:t=""
+    props{
+      actionsType:t="PERFORM_ONE_BY_ONE"
+      conditionsType:t="ALL"
+      enableAfterComplete:b=yes
+    }
+    events{
+      periodicEvent{
+        time:r=10.0
+      }
+    }
+    conditions{
+    }
+    actions{
+      unitSetIndication{
+        set:b=no
+        target:t="t2_helipad_aaa_squad"
+      }
+      unitSetIndication{
+        set:b=no
+        target:t="t1_helipad_aaa_squad"
+      }
+      unitSetIndication{
+        set:b=no
+        target:t="t1_airfield_aaa_squad"
+      }
+      unitSetIndication{
+        set:b=no
+        target:t="t2_airfield_aaa_squad"
+      }
+    }
+    else_actions{
+    }
+  }
+}

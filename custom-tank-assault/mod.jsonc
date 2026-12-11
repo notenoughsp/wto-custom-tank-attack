@@ -1,0 +1,11 @@
+// yo: adds a second tank Assault button next to the stock one, so both stay playable
+{
+  "format": 1,
+  "id": "krei.custom-tank-assault",
+  "name": { "en": "Custom Tank Assault", "zh-CN": "Custom Tank Assault" },
+  "version": "0.4.0",
+  "author": "kreis",
+  "description": { "en": "Assault (Custom) tank PvE mode with unlimited respawns and ammo regen next to the stock Assault." },
+  "api_version": "0.1-experimental",
+  "game_versions": ["2.61.0.*"]
+}

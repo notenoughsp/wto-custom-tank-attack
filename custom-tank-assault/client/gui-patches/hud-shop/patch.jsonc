@@ -1,0 +1,18 @@
+// Mounts the Assault (Custom) shop as its own HUD widget next to whatever vehicle HUD is active
+// (tank, plane, heli); the panel hides itself outside that mode. Required at load time because
+// its ECS mirrors cannot be created later.
+{
+  "id": "custom-tank-assault/hud-shop",
+  "title": "Assault shop panel in the battle HUD",
+  "features": [],
+  "variants": [
+    {
+      "written_for": "2.61.0.64",
+      "file": "reactivegui/widgets.nut",
+      "edits": [
+        { "find": "find-import.nut", "replace": "replace-import.nut" },
+        { "find": "find-hud.nut", "replace": "replace-hud.nut" }
+      ]
+    }
+  ]
+}
